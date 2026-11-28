@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Encuestas | Cuidados Paliativos</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --fondo-pagina: #eef4f6;
+      --acento-principal: #0f766e;
+      --acento-secundario: #2563eb;
+      --acento-calido: #e06d53;
+      --fondo-tarjeta: #ffffff;
+      --borde-tarjeta: #d5e2e6;
+      --texto-principal: #162a33;
+      --texto-secundario: #4f6873;
+      --fondo-circulo: #e6f2f0;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      background: linear-gradient(160deg, #f3f8fa 0%, #e4eff3 100%);
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 28px 20px;
+    }
+
+    .contenedor {
+      width: 100%;
+      max-width: 500px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    .encabezado {
+      background-color: var(--fondo-tarjeta);
+      border: 1.5px solid var(--borde-tarjeta);
+      border-top: 5px solid var(--acento-principal);
+      border-radius: 18px;
+      padding: 24px 26px;
+      margin-bottom: 4px;
+      box-shadow: 0 6px 18px rgba(22, 42, 51, 0.05);
+    }
+
+    .etiqueta {
+      display: inline-block;
+      background-color: var(--fondo-circulo);
+      color: var(--acento-principal);
+      font-size: 0.78rem;
+      font-weight: 600;
+      letter-spacing: 0.03em;
+      text-transform: uppercase;
+      padding: 5px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+
+    h1 {
+      color: var(--texto-principal);
+      font-size: 1.35rem;
+      font-weight: 700;
+      line-height: 1.3;
+      margin-bottom: 8px;
+    }
+
+    .descripcion {
+      color: var(--texto-secundario);
+      font-size: 0.94rem;
+      line-height: 1.55;
+    }
+
+    .recuadro {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      background-color: var(--fondo-tarjeta);
+      border: 1.5px solid var(--borde-tarjeta);
+      border-left: 4px solid var(--acento-secundario);
+      border-radius: 16px;
+      padding: 20px 22px;
+      text-decoration: none;
+      box-shadow: 0 4px 12px rgba(22, 42, 51, 0.04);
+      transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .recuadro:nth-of-type(2) {
+      border-left-color: var(--acento-principal);
+    }
+
+    .recuadro:nth-of-type(3) {
+      border-left-color: var(--acento-calido);
+    }
+
+    .recuadro:hover {
+      border-color: var(--acento-principal);
+      transform: translateY(-2px);
+      box-shadow: 0 10px 22px rgba(22, 42, 51, 0.09);
+    }
+
+    .recuadro:nth-of-type(3):hover {
+      border-color: var(--acento-calido);
+    }
+
+    .texto-grupo {
+      display: flex;
+      flex-direction: column;
+      gap: 4px;
+    }
+
+    .titulo {
+      color: var(--texto-principal);
+      font-size: 1.03rem;
+      font-weight: 600;
+      line-height: 1.35;
+    }
+
+    .subtitulo {
+      color: var(--texto-secundario);
+      font-size: 0.88rem;
+      font-weight: 400;
+    }
+
+    .indicador {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background-color: var(--fondo-circulo);
+      color: var(--acento-principal);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      font-weight: 600;
+      flex-shrink: 0;
+      transition: background-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
+    }
+
+    .recuadro:hover .indicador {
+      background-color: var(--acento-principal);
+      color: #ffffff;
+      transform: translateX(3px);
+    }
+
+    .recuadro:nth-of-type(3):hover .indicador {
+      background-color: var(--acento-calido);
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <main class="contenedor">
+
+    <header class="encabezado">
+      <span class="etiqueta">Cuestionarios</span>
+      <h1>Evaluación en cuidados paliativos</h1>
+      <p class="descripcion">
+        Tu experiencia nos ayuda a dar forma a una solución más humana y práctica en cuidados paliativos. Elige la encuesta según tu rol para comenzar.
+      </p>
+    </header>
+
+    <!-- Recuadro 1 -->
+    <a href="https://forms.cloud.microsoft/r/Yn9PwjNRtF" target="_blank" rel="noopener" class="recuadro">
+      <div class="texto-grupo">
+        <span class="titulo">Encuesta para cuidador interno</span>
+        <span class="subtitulo">Familiar / Allegado</span>
+      </div>
+      <span class="indicador">→</span>
+    </a>
+
+    <!-- Recuadro 2 -->
+    <a href="https://forms.cloud.microsoft/r/hsRkaMzkMu" target="_blank" rel="noopener" class="recuadro">
+      <div class="texto-grupo">
+        <span class="titulo">Encuesta para cuidador externo</span>
+        <span class="subtitulo">Enfermería / Personal Profesional</span>
+      </div>
+      <span class="indicador">→</span>
+    </a>
+
+    <!-- Recuadro 3 -->
+    <a href="https://forms.cloud.microsoft/r/7W6BPZQZm2" target="_blank" rel="noopener" class="recuadro">
+      <div class="texto-grupo">
+        <span class="titulo">Encuesta para Especialista en Cuidados Paliativos</span>
+        <span class="subtitulo">Médico Paliativista</span>
+      </div>
+      <span class="indicador">→</span>
+    </a>
+
+  </main>
+
+</body>
+</html>
